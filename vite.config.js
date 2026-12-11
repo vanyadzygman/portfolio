@@ -1,8 +1,8 @@
 import { defineConfig, pluginSsg } from "minista";
 import path from "path";
 
-export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/portfolio/" : "/",
+export default defineConfig(({ command, isPreview }) => ({
+  base: command === "build" || isPreview ? "/portfolio/" : "/",
   plugins: [pluginSsg()],
   resolve: {
     alias: {
