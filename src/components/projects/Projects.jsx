@@ -1,7 +1,7 @@
 import "./Projects.scss";
 import myPortfolioImg from "@/assets/images/my-portfolio.png";
 import regenImg from "@/assets/images/re-gen.png";
-import testImg from "@/assets/images/test.png";
+import srentImg from "@/assets/images/s-rent.png";
 
 export default () => {
   return (
@@ -47,16 +47,16 @@ export default () => {
         </article>
         <article className="card">
           <div className="card__section card__section--picture">
-            <img className="card__img" src={testImg} alt="" />
+            <img className="card__img" src={srentImg} alt="S-Rent" />
           </div>
           <div className="card__section">
             <h4 className="card__title">
-              <a className="card__link" href="" target="_blank">
-                Auth-F
+              <a className="card__link" href="https://github.com/vanyadzygman/s-rent" target="_blank">
+                S-Rent
               </a>
             </h4>
-            <p className="card__description">Minimalistic form of authorization</p>
-            <p className="card__date">2027...</p>
+            <p className="card__description">Scooter rental backend service</p>
+            <p className="card__date">December 2026</p>
           </div>
         </article>
       </div>
