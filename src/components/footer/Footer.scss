@@ -1,9 +1,9 @@
 .footer {
   height: 40vh;
-  margin-top: 7.5rem;
+  margin-top: 8rem;
   margin-bottom: 2rem;
 
-  @include flex(column, center, normal, 1rem);
+  @include flex(column, center, normal, 2rem);
 
   &__box {
     @include size(100%, 100%);

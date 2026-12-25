@@ -1,5 +1,6 @@
 .projects {
   height: max-content;
+  min-height: calc(100vh - 15.5rem);
   padding-top: var(--padd-top-sec);
 
   @include flex(column, center, normal, 2rem);
